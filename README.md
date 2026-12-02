@@ -18,9 +18,7 @@ Payment depends on *training time* (full, ¾, ½), which VA measures from certif
 under 38 CFR § 21.4270(c). **That is the one number a student cannot look up.** They can obtain
 their certified credit hours and their term dates; they cannot obtain the school's full-time
 figure, their measured training time, or their rate. No official VA tool computes it: the rate
-pages are static tables, the public school-lookup was retired, and the GI Bill Comparison Tool
-lists Chapter 31 in its selector while its code path ignores enrollment entirely and serves a
-rate that expired in 2023.
+pages are static tables and the public school-lookup was retired.
 
 So the person with the most at stake is the only one without the number.
 
@@ -33,8 +31,7 @@ UNKNOWN with the reason, never as an estimate.
 **No rate may be stored without its expiry.** Chapter 31 rates change every 1 October; housing
 allowances every 1 January. The page carries `asOf` and `nextChange` in the data object and
 withholds money after the change date while keeping training time, because the *measurement*
-rule is not dated even though the money is. This constraint came from watching VA's own tool
-serve a three-year-expired figure.
+rule is not dated even though the money is.
 
 **No housing figure is stored at all.** It is ZIP-specific and resets annually; the page asks for
 it and links the issuer, so the number is current by construction rather than by maintenance.
@@ -71,7 +68,7 @@ Each constraint, answered:
 
 Sole engineer, designer, and researcher. Sourced the regulations, wrote the arithmetic, built the
 interface, ran the reviews, and kept the decision record. Reviewed by an external model acting as
-an adversarial judge, and in review with a VR&E counselor and a campus benefits office.
+an adversarial judge.
 
 ## Technology
 
@@ -84,9 +81,11 @@ Authorities implemented: 38 CFR §§ 21.260, 21.310, 21.312, 21.314, 21.4270, 21
 
 ## Status
 
-**Live, in review, and it has failed a gate.** An independent model review returned **FAIL on all 7 criteria**
-on an earlier build and listed six defects; three are now closed. It has not been re-gated, so the
-verdict of record still stands.
+**Not publicly hosted. It failed an independent review and has not been re-reviewed.** The
+review, by a separate model, returned **FAIL on all 7 criteria** on an earlier build and listed six
+defects; three are now closed. Until it is re-reviewed, that verdict stands.
+
+The decision log behind this is in [DECISIONS.md](DECISIONS.md).
 
 **What that review caught matters more than that it failed.** The rounding rule: VA drops the
 fractional unit, and rounding to nearest turned 6.75 into 7, *overstating* training time and

@@ -1,14 +1,14 @@
 # Decision log: public subset
 
-Fifteen entries from a working decision log kept while building. Each records what was decided,
-what it cost, and what would undo it. **They are dated at the time, not reconstructed afterwards.**
+Fifteen entries from a working decision log kept while building. Each records what happened and
+what I decided; a few also record what it cost or what would undo it. The dates are in the full
+log and are not shown here.
 
 Most were chosen because I was wrong in them.
 
 > **Why this exists as a portfolio piece.** A brag document is retrospective and self-reported.
 > A decision log is contemporaneous and falsifiable, which is the property that makes a signal
-> expensive to fake, and the reason it is worth more than a list of technologies. Of fourteen
-> early-career portfolios reviewed for comparison, one published reasoning rather than outcomes.
+> expensive to fake, and the reason it is worth more than a list of technologies.
 >
 > The full log runs to 157 entries. This is a curated subset with nothing personal in it.
 
@@ -56,7 +56,8 @@ missing idea.
 
 A personal-data guard fired six times in two sessions, every time on ordinary prose, and caught
 nothing. **Six false positives, zero true positives.** Google's published static-analysis practice
-sets **under 10% effective false positives** to enable a check at commit time; this one sat at 100%.
+allows **under 10% effective false positives** for checks shown during code review (Sadowski et al.,
+CACM 2018, [doi:10.1145/3188720](https://doi.org/10.1145/3188720)); this one sat at 100%.
 
 The cause was one character: a case-insensitive flag defeating the pattern's own `[A-Z][a-z]+`.
 Every suffix token in it (Way, Lane, Court, Drive) is also an ordinary English noun.
@@ -95,8 +96,7 @@ The check that catches it is `git branch -vv` and an empty upstream column. Noth
 
 A claim circulates widely that a 2025 study found 83% of hiring managers trust GitHub profiles over
 resumes, bundled with "10+ starred repos gets 4× more interviews." Checked the named company's own
-site: **nothing of the kind exists.** It propagates through content farms citing each other, and it
-contradicts the one real study, which rates star counts *unreliable*.
+site: **nothing of the kind exists.** It propagates through content farms citing each other.
 
 **Undo:** none. Refusing to cite something is not reversible and should not be.
 
@@ -112,7 +112,7 @@ either review of it.**
 
 ### 11 · Scouted before building, because the obvious artifact would have been wrong
 
-Asked to build an office tool for a VA counselor who "can't get her veterans paid." The obvious move
+Asked to build an office tool to help a VA counselor whose veterans were not getting paid. The obvious move
 was a calculator. Research first established that she is not reaching the computation: she is stuck
 at a certification gate she does not control, which VA proposed a deadline for in 2024 and never
 finalized.
@@ -158,5 +158,5 @@ overstated what a part-time veteran was owed.
 
 ## What this log is for
 
-Every entry carries a reversal: the specific command or action that undoes it. That column exists
-because a decision you cannot undo is a commitment, and should be recorded differently.
+Where an entry records an undo, it names the specific command or action that reverses it. That
+matters because a decision you cannot undo is a commitment, and should be recorded differently.
