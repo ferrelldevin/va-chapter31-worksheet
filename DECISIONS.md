@@ -7,7 +7,7 @@ log and are not shown here.
 Most were chosen because I was wrong in them.
 
 > **Why this exists as a portfolio piece.** A brag document is retrospective and self-reported.
-> A decision log is contemporaneous and falsifiable, which is the property that makes a signal
+> A decision log written at the time is falsifiable, which is the property that makes a signal
 > expensive to fake, and the reason it is worth more than a list of technologies.
 >
 > The full log runs to 157 entries. This is a curated subset with nothing personal in it.
