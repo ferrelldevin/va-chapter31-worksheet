@@ -66,9 +66,10 @@ Each constraint, answered:
 
 ## Responsibilities
 
-Sole engineer, designer, and researcher. Sourced the regulations, wrote the arithmetic, built the
-interface, ran the reviews, and kept the decision record. Reviewed by an external model acting as
-an adversarial judge.
+I decided what the worksheet computes and which way it is allowed to be wrong. I sourced the
+regulations, set the arithmetic rules, ran the reviews and kept the decision record. AI coding agents
+wrote the code and the interface from those rules. Reviewed by a separate model acting as an
+adversarial judge.
 
 ## Technology
 
@@ -97,9 +98,8 @@ declared the rule "a judgment call" in the review packet. It was not.
   multi-session rule with a worked example. A false *"no answer exists"* is worse than a wrong
   number, and it shipped for a day.
 - § 21.312 reduced work tolerance lets a reduced course load *be* full time. A credit-hours-in tool
-  silently under-predicts for those veterans, and a VR&E caseload is disproportionately that
-  population. **This tool is wrong for the people most likely to open it**, and it says so on
-  the page rather than hiding it.
+  silently under-predicts for those veterans, **so it is wrong for them**, and it says so on the
+  page rather than hiding it.
 - Every regulation quote came from a faithful mirror rather than the issuer, which the project's
   own gate distinguishes. The rate figures *are* issuer-verified.
 
